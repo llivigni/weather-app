@@ -18,7 +18,7 @@ function App() {
   const handleSubmit = (event) => {
     event.preventDefault();
     console.log(city);
-    fetch(`http://api.weatherapi.com/v1/forecast.json?key=c4080c678b1a4975b3d150322251909&q=${city}&days=7&aqi=no&alerts=no`)
+    fetch(`https://api.weatherapi.com/v1/forecast.json?key=c4080c678b1a4975b3d150322251909&q=${city}&days=7&aqi=no&alerts=no`)
       .then(response => response.json())
       .then(data => {
         setWeather(data);
